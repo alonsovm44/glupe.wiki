@@ -13,55 +13,7 @@ You can use `-t` flag to tell Yori you *do not want an executable* file output, 
 `$ yori input.py -o output.c -t`
 This keeps automatically the ouput source code, in this case, C, from the python file. 
 
-## Yori config
-`yori config see` will output this 
-```bash
---- YORI CONFIGURATION ---
-  Max Retries: 10
-[CLOUD]
-  Protocol : openai
-  Model    : gpt-4o
-  URL      : https://apifreellm.com/api/v1/chat
-  API Key  : apf...h8y
 
-[LOCAL]
-  Model    : qwen2.5-coder:3b
-  URL      : http://localhost:11434/api/generate
---------------------------
-```
-If you need help to see how to use config type `yori config` it should output this
-```bash
-Usage: yori config <key> <value>
-       yori config see
-       yori config model-local (Interactive selection)
-
-Keys:
-  api-key         : Set Cloud API Key
-  max-retries     : Set Max Retries (Default: 15)
-  cloud-protocol  : Set protocol ('openai', 'google', 'ollama')
-  model-cloud     : Set Cloud Model ID
-  url-cloud       : Set Cloud API URL
-  model-local     : Set Local Model ID
-  url-local       : Set Local API URL
-```
-## configure models in cloud and local
-`yori config model-cloud <model name>`
-e.g 
-`yori config model-cloud gemini-1.5-flash`
-`yori config model-cloud gpt-4o`
-
-To configure the local model you can type
-`yori config model-local` it will open an interactive menu
-```bash
-[INFO] Scanning for local Ollama models...
-
---- Installed Local Models ---
-1. qwen2.5-coder:3b
-2. qwen2.5-coder:7b
-
-Select model number (or 0 to cancel): 1
-```
-This sets qwen2.5-coder:3b as default local model
 
 ## Semantic code injection 
 You can scaffold and prototype fast with Yori, describe your project in text files and let Yori build your project for you. 
