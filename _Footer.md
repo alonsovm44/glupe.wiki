@@ -1,1 +1,1 @@
-Here you can find all Yori related info
+Here you can find all kinds of Glupe documentation and related info
