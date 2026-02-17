@@ -1,6 +1,6 @@
 # Cases where Glupe could be useful
 
-## Case 1: The User: The Overworked CTO or Solo Founder.
+## Case 1: The Overworked CTO or Solo Founder.
 
 - The Problem: They need a complex feature (e.g., "User Authentication with 2FA") for their app. They don't have the time to write it from scratch, and they don't trust copy-pasting code from the internet (security risks, bad style, wrong language).
 
