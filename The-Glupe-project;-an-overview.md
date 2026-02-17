@@ -19,7 +19,7 @@ Paradigms like AI powered autocompletion avoid the "all or nothing" problem by n
 
 Another approach is chat-based IDE extensions, like Copilot or Google Gemini for VS Code. You prompt what you want and the IA Agent will suggest changes which you can audit, decline or accept. However there is no absolute control on where the AI will suggest changes or limits on what it can touch and what not.
 
-Glupe solves this with Semantic Containers. By using the $${ ... }$$ syntax in your source code, developers create hard boundaries. The code outside the containers (the architecture, imports, and interfaces) remains strictly human-controlled and read-only for the AI. The AI is only allowed to work inside the containers. This allows teams to leverage the speed of AI for implementation details without risking the architectural integrity of the system. 
+Glupe solves this with Semantic Containers. By using the `$${ ... }$$` syntax in your source code, developers create hard boundaries. The code outside the containers (the architecture, imports, and interfaces) remains strictly human-controlled and read-only for the AI. The AI is only allowed to work inside the containers. This allows teams to leverage the speed of AI for implementation details without risking the architectural integrity of the system. 
 
 > Note: To allow for incremental building, containers can be named and the intent hashed in cache so only the expensive AI generation is called for those that changed intent. 
 
