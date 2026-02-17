@@ -1,1 +1,1 @@
-Welcome to the yori wiki!
+Welcome to the official Glupe wiki on GitHub, here you can find all Glupe related docs and abouts. 
