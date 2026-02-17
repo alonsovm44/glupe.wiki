@@ -9,7 +9,7 @@ They run `glupe pull johnson23:auth_2fa.glp`.
 
 - They get a "Logic Container" (not a locked binary).
 - They inspect the readable intent to verify it's safe.
-- They run `glupe auth_2fa.glp -rust` (or -python).
+- They run `glupe auth_2fa.glp -make -local`.
 
 The Result: They instantly get professional, source-code access to the feature in their specific language, ready to customize. It kills "Not Invented Here" syndrome and Vendor Lock-in at the same time.
 
