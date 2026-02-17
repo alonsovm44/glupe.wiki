@@ -25,15 +25,17 @@ Glupe solves this with Semantic Containers. By using the `$${ ... }$$` syntax in
 
 ## Goal number 2: 
 
-For the history of computing, "Source Code" has been synonymous with "Syntax." A program written in a specific language eventually becomes "Legacy Code"—frozen in time, difficult to maintain, and incompatible with modern systems. Code "rots" because the environment (compilers, libraries, operating systems) changes, while the syntax remains static.
+For the history of computing, "Source Code" has been synonymous with "Syntax." A program written in a specific language eventually becomes "Legacy Code"—frozen in time, difficult to maintain, and incompatible with modern systems. Code "rots" because the environment (compilers, libraries, operating systems) changes, while the syntax remains static. Your code may work now, but there is no guarantee it may work in 5 or 10 years.
 
-Glupe proposes a shift: Intent is the Source of Truth.
+Currently the Big Tech paradigm is to treat intent and pompts as disposable, ephemeral and untrackable sources of information. Glupe proposes a shift: Intent is the Source of Truth, to treat intent as a first class citizen.
 
 A `.glp` file contains the logic of the program expressed in natural language. The specific syntax (C++, Python, Rust) is merely a temporary compilation target.
 
-Language Agnostic: You can write an algorithm once and compile it to Python for prototyping, then re-compile the same file to C++ or Rust for production performance.
-Time Agnostic: In 10 or 20 years, when current libraries are obsolete, the .glp file remains valid. A future version of Glupe can re-compile the intent using the standards of that era.
-This creates "Immortal Software." We stop archiving "dead code" and start archiving "living intent."
+- Language Agnostic: You can write an algorithm once and use Glupe to convert it to Python for prototyping, then re-compile the same file to C++ or Rust for production performance.
+
+- Time Agnostic: In 10 or 20 years, when current libraries are obsolete, the .glp file remains valid. A future version of Glupe can re-compile the intent using the standards of that era.
+
+This creates "Immortal Software." We stop archiving "dead code" and start archiving "living intent." This also means legacy code is no loger dead code, it can be refined via Glupe back into its intent and converted into modern code. 
 
 ## Goal 3:
 
@@ -55,7 +57,7 @@ he Glupe Shift:
 Because Glupe abstracts away the syntax and boilerplate:
 
 1 line of Intent ≈ 10 lines of Code.
-The domain expert writes pure logic. They don't necessarily write try/catch blocks; they write $$ handle errors gracefully $$. They don't write API wrappers; they write $$ fetch data from Salesforce $$.
+The domain expert writes pure logic. They don't necessarily write try/catch blocks; they write `$${ handle errors gracefully }$$`. They don't write API wrappers; they write `$${ fetch data from Salesforce }$$`.
 
 What does 250 lines of Intent look like?
 It is enough to build:
@@ -72,7 +74,7 @@ The "250:90 Rule" means we don't need to teach biology or finance majors how to 
 
 As a result, the domain expert (like a biologist or an accountant) no longer needs to learn the intricate details of a programming language. They can simply describe the logic in natural language and their jargon: $$ Filter the data where age > 30 and calculate the average income $$. Glupe handles the translation into optimized, professional-grade code, ideally python scripts.
 
-This shifts the power dynamic. It allows the other 99.7% of humanity to stop being passive consumers of technology and start being active creators. We unlock a massive wave of innovation by allowing experts to build the tools they need, rather than waiting for the tools to be built for them.
+This shifts the power dynamic. It allows the other 99.7% of humanity, or at least a potential portion, to stop being passive consumers of technology and start being active creators. We unlock a massive wave of innovation by allowing experts to build the tools they need, rather than waiting for the tools to be built for them.
 
 
 
