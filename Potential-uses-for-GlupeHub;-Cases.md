@@ -27,7 +27,7 @@ The User: The Early-Stage Startup Founder (Technical).
 The Result: In minutes and seconds, their Python codebase is transpiled into valid, high-performance Rust. They migrated their stack without 
 "rewriting" a single line of logic. Glupe Hub solved the "Migration Cost" problem.
 
-> Alternatively, users can run `glupe core_engine.py -core_engine_rs.rs -t for direct transpilation`
+> Alternatively, users can run `glupe core_engine.py -core_engine_rs.rs -t` for direct transpilation. Using `-refine` instead can be useful to preserve the intentional program image (IPI).
 
 ## Case 3: The "Bus Factor" Crisis
 The User: The Engineering Team Lead.
