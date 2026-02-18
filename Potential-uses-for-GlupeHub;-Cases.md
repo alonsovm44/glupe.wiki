@@ -21,7 +21,7 @@ The User: The Early-Stage Startup Founder (Technical).
 
 **The Glupe solution:**
 
-- They run glupe core_engine.py -refine to strip away the Python syntax, leaving a core_engine.glp file (pure logic).
+- They run `glupe core_engine.py -refine` to strip away the Python syntax, leaving a core_engine.glp file (pure logic).
 - They upload core_engine.glp to Glupe Hub as a private backup.
 - They run glupe core_engine.glp -rust -o engine.rs.
 The Result: In minutes and seconds, their Python codebase is transpiled into valid, high-performance Rust. They migrated their stack without 
