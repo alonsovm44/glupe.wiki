@@ -1,34 +1,35 @@
-# Yori features by devs for devs.
+# Glupe features overview by devs for devs.
 
-# TECHNICAL FEATURES OF YORI THAT ARE NICE TO KNOW
+# TECHNICAL FEATURES OF GLUPE THAT ARE NICE TO KNOW
 
 ## Universal text file input
-Yori supports any text file WITH VALID LOGIC for input. e.g:
-`$ yori myidea.txt -o myapp.exe `
-`$ yori myscript.py -o app.exe`
+Glupe supports any text file WITH VALID LOGIC for input. e.g:
+`$ glupe myidea.txt -o myapp.exe `
+`$ glupe myscript.py -o app.exe`
 it will look for program instructions in the file and will transpile the provided logic to a target language (like C++) and compile with its compiler (assuming it is installed) in a native binary executable or script if it is an interpreted language.
 
-## Yori as transpiler
+## Glupe as transpiler
 You can use `-t` flag to tell Yori you *do not want an executable* file output, only the source. Use it like this
-`$ yori input.py -o output.c -t`
+`$ glupe input.py -o output.c -t`
 This keeps automatically the ouput source code, in this case, C, from the python file. 
 
-
-
 ## Semantic code injection 
-You can scaffold and prototype fast with Yori, describe your project in text files and let Yori build your project for you. 
+Semantic code injection (SCI) is a method by which natural language instructions can be embedded in a hard syntax language codebase as executable instructions. 
+
+## Rapid prototyping (a 3D printer for software)
+You can scaffold and prototype fast with Glupe, describe your project image in text files (.txt, .glp) and let Glupe build your project for you. 
 Example project architecture
 
 ```text
 COM{ 
-  YORI PROJECT: Math Utils Library
+  GLUPE PROJECT: Math Utils Library
   TARGET: C++
   MODE: Make
 }
 
 INTENT: "Create a reusable math library and a program that uses it"
 
-COM= ESTRUCTURA DEL PROYECTO
+COM= PROJECT STRUCTURE
 
 COM= 1. Header Definition
 COM= The interface of our library
