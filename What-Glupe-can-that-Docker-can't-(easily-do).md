@@ -36,3 +36,17 @@ Result: True "Write Once, Run Everywhere" without the overhead of heavy registri
 - Docker: Needs containerd, runc, and root-level permissions.
 
 - Glupe: Only needs a C++ compiler (gcc/clang) and a network connection. It has a near-zero idle footprint and doesn't require complex virtualization.
+
+**Comparison Summary**
+Feature | Docker | Glupe
+-- | -- | --
+Payload Size | Heavy (MBs) | Ultra-Light (KBs)
+Deployment | Pulling Layers | Injecting Logic
+Hardware | Architecture-locked | Architecture-agnostic
+Cost (Data) | High | Negligible
+Update Speed | Seconds/Minutes | Milliseconds
+
+### The Verdict
+
+Docker is a moving truck: Great for moving a whole house with all its furniture.
+Glupe is the blueprint and a 3D printer: You just send the "idea" and the house builds itself exactly how it needs to be for the specific terrain it's on.
